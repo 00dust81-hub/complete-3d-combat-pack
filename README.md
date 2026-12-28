@@ -6,13 +6,14 @@ A curated collection of **open-license 3D assets** organized across two complete
 
 ---
 
-## Direct ZIP Downloads (Releases)
+## Direct Download / التنزيل المباشر
 
-يمكنك تنزيل الحزم المضغوطة كاملةً بضغطة واحدة من صفحة **[Releases](https://github.com/00dust81-hub/complete-3d-combat-pack/releases)**:
-- **`Combat_And_Vehicles_Pack_V1_V2.zip`** (~223 MB) — كل شيء مدمجاً في ملف واحد (V1 خفيف + V2 كامل).
-- **`Military_Pack_V2.zip`** (~143 MB) — المركبات البرية والجوية والبحرية + القذائف وC4 + القاعدة العسكرية الثلجية.
-- **`Combat_3D_Pack_Light.zip`** (~80 MB) — أسلحة وقنابل وشخصيات وميك وفضائيون وخرائط معيارية خفيفة.
-- **`Complete_3D_Combat_Pack.zip`** (~533 MB) — الدفعة الأولى الكاملة بدقة خامات **4K PBR** وملفات Blender وSponza الكاملة.
+يمكنك تنزيل المستودع كاملاً (**V1 + V2 — 770 ملفاً**) بضغطة واحدة من GitHub بدون أي تسجيل دخول:
+- **[تحميل الكل ZIP مباشرةً (`main.zip`)](https://github.com/00dust81-hub/complete-3d-combat-pack/archive/refs/heads/main.zip)**
+- أو عبر Git:
+  ```bash
+  git clone https://github.com/00dust81-hub/complete-3d-combat-pack.git
+  ```
 
 ---
 
